@@ -1,6 +1,6 @@
 # Firmware Info
 
-## Polyend Tracker Testing Procedure
+## Testing Procedure
 
 ![](https://github.com/patois/RETracker/blob/main/rsrc/wiki/testingprocedure.png)
 
@@ -8,7 +8,7 @@ The Tracker has a built-in testing procedure that can be activated by going to t
 
 ![](https://github.com/patois/RETracker/blob/main/rsrc/wiki/tracker_code.png)
 
-## Polyend Tracker serial / debug interface
+## Serial / Debug Interface
 
 The Tracker exposes a debug interface via USB serial ([CDC](https://en.wikipedia.org/wiki/USB_communications_device_class)).
 Supported commands:
