@@ -1,4 +1,4 @@
-# Firmware Info
+# Testing and Debugging
 
 ## Testing Procedure
 
